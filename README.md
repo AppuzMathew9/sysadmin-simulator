@@ -47,14 +47,6 @@ To log history every 5 minutes on Linux:
 */5 * * * * /bin/bash /path/to/server_monitor.sh
 ```
 
-## 📋 Interview Talking Points
-
-> "I built two interconnected projects: **Server Guardian** and a **Ticket Simulator**. 
-> 
-> Guardian provides real-time monitoring across **Linux (Bash) and Windows (PowerShell)**, detecting service failures and logging them automatically. 
-> 
-> The Ticket Simulator allowed me to practice high-pressure troubleshooting scenarios like website timeouts, permission errors, and network outages. These projects demonstrate my ability to automate monitoring while maintaining a deep understanding of the common issues customers face in a server environment."
-
 ## 📁 File Structure
 - `server_monitor.sh`: Core Bash logic for system checks.
 - `server_log.txt`: Generated log file (history of checks).
