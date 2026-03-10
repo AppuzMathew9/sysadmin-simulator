@@ -1,0 +1,9 @@
+# System Files
+server_log.txt
+*.pyc
+__pycache__/
+.env
+
+# Windows Files
+Thumbs.db
+desktop.ini
